@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>OVERT — Drop Nº04 · Doha</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loader"><div class="pill-logo"></div><div class="rule"><i id="load-bar"></i></div><span id="load-num">000</span></div>
+
+<header id="top">
+  <div class="lcell">
+    <div class="pill-logo" role="img" aria-label="OVERT"></div>
+    <button id="left" aria-label="Back to rail" tabindex="-1">← Back to rail</button>
+  </div>
+  <nav id="nav" aria-label="Main"><a href="#" class="on">Home</a><a href="#">Drop 04</a><a href="#">The Rail</a><a href="#">Runway</a><a href="#">Doha</a></nav>
+  <div class="right">
+    <button id="sfx" aria-label="Sound effects" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z"/><path class="w" d="M16 9c2 2 2 4 0 6M19 6.5c3.5 3.5 3.5 7.5 0 11"/><path class="x" d="M16 9l6 6M22 9l-6 6"/></svg></button>
+    <button id="bag-btn" class="pill">Bag <span id="bag-count">00</span></button>
+  </div>
+</header>
+
+<p id="eyebrow"><b>NEW COLLECTION</b><i></i><span>PREMIUM STREETWEAR</span></p>
+
+<main id="stage">
+  <div id="rail" aria-hidden="true"><i></i></div>
+  <div id="strand" aria-hidden="true"></div>
+  <canvas id="gl" aria-label="Clothing rail. Scroll or drag to move, arrow keys to browse, Enter to look closer."></canvas>
+
+  <div id="rail-ui">
+    <div id="label"><h2 id="label-name"></h2><p id="label-price"></p></div>
+    <button id="view" class="pill">View the piece</button>
+    <p id="hint"><span class="fine-only">Scroll or drag to move</span><span class="touch-only">Swipe to move</span><br><span class="fine-only">Click to look closer</span><span class="touch-only">Tap to look closer</span></p>
+    <p id="craft">Crafted in Doha.<br>Cut oversized.</p>
+    <div id="prog" aria-hidden="true"><i></i></div>
+  </div>
+
+  <section id="panel" aria-label="Product details">
+    <p id="idx"></p>
+    <h1 id="title"></h1>
+    <p id="price"></p>
+    <p id="colorway"></p>
+    <div id="views" role="tablist" aria-label="View"><button role="tab" aria-selected="true" data-v="0">Front</button><button role="tab" aria-selected="false" data-v="1">Back</button></div>
+    <p class="lbl">Size</p>
+    <div id="sizes" role="group" aria-label="Size"><button>S</button><button>M</button><button>L</button><button>XL</button></div>
+    <button id="add">Add to bag</button>
+    <div class="row2"><span id="cname"></span><button id="vpp">View product page</button></div>
+    <div class="stepper">
+      <button id="prev" aria-label="Previous piece"><svg viewBox="0 0 24 24"><path d="M20 12H4M10 6l-6 6 6 6"/></svg></button>
+      <span id="counter"></span>
+      <button id="next" aria-label="Next piece"><svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button>
+    </div>
+  </section>
+</main>
+
+<div id="scrim"></div>
+<aside id="drawer" role="dialog" aria-modal="true" aria-label="Your bag">
+  <div class="head"><h2>Your bag</h2><button id="close" class="pill" aria-label="Close bag">Close</button></div>
+  <ul id="lines"></ul>
+  <div class="foot"><p><span>Subtotal</span><b id="subtotal">₹0</b></p><button id="checkout">Checkout</button></div>
+</aside>
+<p id="live" class="sr" aria-live="polite"></p>
+<div id="ring" aria-hidden="true"></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
